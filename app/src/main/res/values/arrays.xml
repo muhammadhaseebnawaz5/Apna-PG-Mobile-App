@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="price_initial_values">
+        <item>0</item>
+        <item>50000</item>
+    </integer-array>
+
+    <string-array name="cities_array">
+        <item>Karachi</item>
+        <item>Lahore</item>
+        <item>Islamabad</item>
+        <item>Rawalpindi</item>
+        <item>Faisalabad</item>
+        <item>Multan</item>
+        <item>Peshawar</item>
+        <item>Quetta</item>
+        <item>Sialkot</item>
+        <item>Gujranwala</item>
+        <item>Mardan</item>
+        <item>Murree</item>
+        <item>Bahawalpur</item>
+    </string-array>
+</resources>

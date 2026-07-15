@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Brand Colors -->
+    <color name="primary">#90CAF9</color> <!-- Lighter blue for dark mode -->
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1E88E5</color>
+    <color name="accent">#4DD0E1</color>
+
+    <!-- Dark Mode Neutrals -->
+    <color name="white">#1E1E1E</color> <!-- Surface white -->
+    <color name="background">#121212</color>
+    <color name="background_light">#121212</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="text_primary">#E1E1E1</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="divider">#2C2C2C</color>
+    <color name="black">#FFFFFF</color> <!-- Reverse black/white for semantic usage -->
+    <color name="off_white">#1A1A1A</color>
+    <color name="gray">#A0A0A0</color>
+    <color name="gray_light">#2A2A2A</color>
+    <color name="border_color">#333333</color>
+    
+    <!-- Components -->
+    <color name="bot_bubble">#1E2A3A</color>
+    <color name="chat_bg">#121212</color>
+    <color name="search_stroke">#333333</color>
+</resources>

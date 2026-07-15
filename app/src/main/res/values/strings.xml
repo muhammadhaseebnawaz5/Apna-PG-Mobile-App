@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apna PG</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="browse_rooms">Browse Rooms</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="profile">Profile</string>
+    <string name="home">Home</string>
+    <string name="no_internet">No Internet Connection</string>
+    <string name="retry">Retry</string>
+    <string name="email_address">Email Address</string>
+    <string name="default_web_client_id">your_google_client_id_here</string>
+
+
+</resources>

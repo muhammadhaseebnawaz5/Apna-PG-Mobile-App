@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ============================================================
+# SENSITIVE FILES — DO NOT COMMIT THESE TO VERSION CONTROL
+# ============================================================
+
+# Firebase configuration (contains API keys)
+app/google-services.json
+google-services.json
+
+# Keystore / signing credentials
+*.keystore
+*.jks
+keystore.properties
+
+# Build logs and debug files (not needed in VCS)
+build_log*.txt
+build_errors.txt
+build_output*.txt
+build_stderr.txt
+resource_error_log.txt
+dependencies*.txt
+database-debug.log
+firestore-debug.log

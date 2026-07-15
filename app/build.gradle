@@ -1,0 +1,84 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace = "com.apna.pgapp"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.apna.pgapp"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        multiDexEnabled = true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        viewBinding = true
+    }
+}
+
+dependencies {
+    implementation libs.androidx.multidex
+
+
+    implementation libs.androidx.appcompat  // Latest stable appcompat
+    implementation libs.material  // Latest stable Material
+    implementation libs.androidx.constraintlayout  // Latest stable
+    implementation libs.androidx.recyclerview  // Latest stable RecyclerView
+    implementation libs.androidx.cardview
+    implementation libs.circleimageview
+
+    // Firebase BoM – latest stable
+    implementation platform ('com.google.firebase:firebase-bom:34.7.0')
+    implementation libs.firebase.auth
+    implementation libs.firebase.firestore
+    implementation libs.firebase.storage
+    implementation libs.firebase.messaging
+
+    // Firebase ML Kit
+    implementation 'com.google.mlkit:image-labeling:17.0.7'
+    implementation 'com.google.mlkit:text-recognition:16.0.0'
+
+    // Picasso (for ImageAnalysisService)
+    implementation 'com.squareup.picasso:picasso:2.8'
+
+
+
+    // Glide – latest v4 stable
+    implementation libs.glide
+    implementation libs.androidx.activity
+    annotationProcessor libs.compiler
+
+    // ImagePicker
+    implementation libs.imagepicker
+
+    // Google Maps
+    implementation libs.play.services.maps.v1920
+    // Google Sign-In
+    implementation 'com.google.android.gms:play-services-auth:20.7.0'
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    // Trigger Sync
+}
